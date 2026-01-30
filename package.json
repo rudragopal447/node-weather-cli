@@ -1,0 +1,11 @@
+{
+  "name": "node-weather-cli",
+  "version": "1.0.0",
+  "description": "Simple CLI that fetches current weather for a city using Nominatim + Open-Meteo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
